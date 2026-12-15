@@ -4,11 +4,11 @@
 
 **Work you can re-check.**
 
-[Website](https://adineo-cmd.github.io/open-research-lab/) · [Findings](open-discovery-lab/FINDINGS.md) · [How it works](#how-it-works)
+[Website](https://zenithal-409.github.io/open-research-lab/) · [Findings](open-discovery-lab/FINDINGS.md) · [How it works](#how-it-works)
 
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-CSS-JS-5C6BC0?logo=html5&logoColor=white)
 
-[![Stars](https://img.shields.io/github/stars/adineo-cmd/open-research-lab?style=flat&logo=github&label=stars)](https://github.com/adineo-cmd/open-research-lab/stargazers) [![Last commit](https://img.shields.io/github/last-commit/adineo-cmd/open-research-lab?style=flat)](https://github.com/adineo-cmd/open-research-lab/commits)
+[![Stars](https://img.shields.io/github/stars/zenithal-409/open-research-lab?style=flat&logo=github&label=stars)](https://github.com/zenithal-409/open-research-lab/stargazers) [![Last commit](https://img.shields.io/github/last-commit/zenithal-409/open-research-lab?style=flat)](https://github.com/zenithal-409/open-research-lab/commits)
 
 </div>
 
@@ -36,7 +36,7 @@ A seven-page, mobile-first site, not a single demo page:
 | `findings.html` | Searchable, filterable 77-entry findings ledger with expandable detail. |
 | `research.html` | Research tracks, selected proved results and certificate counts. |
 | `librephone.html` | LibrePhone contributions, firmware areas and the boundary rules. |
-| `projects.html` | All 29 public adineo-cmd repositories, searchable and filterable by language. |
+| `projects.html` | All 29 public zenithal-409 repositories, searchable and filterable by language. |
 | `apps.html` | The ten reasoning instruments, Atrium and the data-boundary rules. |
 | `method.html` | The five steps, what is not claimed, and how the site is generated. |
 
@@ -79,7 +79,7 @@ flowchart LR
 
 ## Website
 
-Published at **https://adineo-cmd.github.io/open-research-lab/** from the
+Published at **https://zenithal-409.github.io/open-research-lab/** from the
 [`docs/`](docs/) directory (GitHub Pages, branch `main`).
 
 To regenerate the site data and preview locally:
@@ -121,7 +121,7 @@ python3 astronomy/high-pm-survey/scripts/check_knownness.py --help
 ```text
 docs/                      seven-page showcase site (GitHub Pages source)
 site/content.json          curated site copy
-site/projects.json         adineo-cmd repository catalog snapshot
+site/projects.json         zenithal-409 repository catalog snapshot
 scripts/build_site_data.py regenerates docs/data.js
 scripts/build_project_catalog.py refreshes the repository catalog
 math/grid-ramsey/          A399620 / A399621 values and bounds
@@ -134,8 +134,8 @@ open-discovery-lab/        the merged findings ledger, journal and four tracks
 ```
 
 Other repositories represented on the website:
-[LibrePhone Blob Research](https://github.com/adineo-cmd/librephone-blob-research)
-and the [adineo-cmd2 apps](https://github.com/adineo-cmd2).
+[LibrePhone Blob Research](https://github.com/zenithal-409/librephone-blob-research)
+and the [zenithal-410 apps](https://github.com/zenithal-410).
 
 ## Prior-art watch
 
